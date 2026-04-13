@@ -1,0 +1,19 @@
+<resources>
+    <string name="app_name">Campus Market Hub</string>
+    <string-array name="categories_input">
+        <item>Book</item>
+        <item>Electronics</item>
+        <item>School Supplies</item>
+        <item>Clothing</item>
+        <item>Others</item>
+    </string-array>
+
+    <string-array name="categories_filter">
+        <item>All</item>
+        <item>Book</item>
+        <item>Electronics</item>
+        <item>School Supplies</item>
+        <item>Clothing</item>
+        <item>Others</item>
+    </string-array>
+</resources>
