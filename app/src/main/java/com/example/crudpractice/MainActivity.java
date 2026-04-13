@@ -51,6 +51,7 @@ public class MainActivity extends AppCompatActivity {
                         .create();
 
                 addForm.tvFormTitle.setText("Add Post");
+                addForm.btnAction.setText("Add");
                 setupFormDropdown(addForm);
 
                 // handle add post

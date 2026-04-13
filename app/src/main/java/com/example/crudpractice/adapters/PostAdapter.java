@@ -86,6 +86,7 @@ public class PostAdapter extends RecyclerView.Adapter<PostAdapter.ViewHolder> {
                         .create();
 
                 editForm.tvFormTitle.setText("Edit Post");
+                editForm.btnAction.setText("Save changes");
                 setupEditDropdown(v.getContext(), editForm, post.getCategory());
 
                 // setup fields
